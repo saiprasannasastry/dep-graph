@@ -1,0 +1,86 @@
+{
+  "mode": "collected",
+  "generatedAt": "2026-03-22T12:29:25.054Z",
+  "projectRoot": "/Users/sprasanna/dev/github.com/sprasanna/dep-graph",
+  "outputDir": "/Users/sprasanna/dev/github.com/sprasanna/dep-graph/agent-sessions",
+  "windowMinutes": 90,
+  "cutoffTime": "2026-03-22T10:59:25.045Z",
+  "providers": {
+    "codex": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /Users/sprasanna/.codex/sessions",
+      "artifacts": []
+    },
+    "claude": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /Users/sprasanna/.claude/projects",
+      "artifacts": []
+    },
+    "opencode": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /Users/sprasanna/Library/Application Support/opencode/opencode.db",
+      "artifacts": []
+    },
+    "cursor": {
+      "found": 1,
+      "copied": 2,
+      "skippedReason": null,
+      "artifacts": [
+        {
+          "provider": "cursor",
+          "sourcePath": "/Users/sprasanna/Library/Application Support/Cursor/User/workspaceStorage/d2ff55c4f6ce77480763240ce2169fc4/workspace.json",
+          "copiedPath": "cursor/d2ff55c4f6ce77480763240ce2169fc4/workspace.json",
+          "timestampUsed": "2026-03-22T12:29:12.946Z",
+          "type": "workspace_metadata",
+          "metadata": {
+            "matchedFolders": [
+              "/Users/sprasanna/dev/github.com/sprasanna/dep-graph"
+            ]
+          }
+        },
+        {
+          "provider": "cursor",
+          "sourcePath": "/Users/sprasanna/Library/Application Support/Cursor/User/workspaceStorage/d2ff55c4f6ce77480763240ce2169fc4/state.vscdb",
+          "copiedPath": "cursor/d2ff55c4f6ce77480763240ce2169fc4/state.vscdb",
+          "timestampUsed": "2026-03-22T12:29:12.946Z",
+          "type": "workspace_state",
+          "metadata": {
+            "matchedFolders": [
+              "/Users/sprasanna/dev/github.com/sprasanna/dep-graph"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "provider": "cursor",
+      "sourcePath": "/Users/sprasanna/Library/Application Support/Cursor/User/workspaceStorage/d2ff55c4f6ce77480763240ce2169fc4/workspace.json",
+      "copiedPath": "cursor/d2ff55c4f6ce77480763240ce2169fc4/workspace.json",
+      "timestampUsed": "2026-03-22T12:29:12.946Z",
+      "type": "workspace_metadata",
+      "metadata": {
+        "matchedFolders": [
+          "/Users/sprasanna/dev/github.com/sprasanna/dep-graph"
+        ]
+      }
+    },
+    {
+      "provider": "cursor",
+      "sourcePath": "/Users/sprasanna/Library/Application Support/Cursor/User/workspaceStorage/d2ff55c4f6ce77480763240ce2169fc4/state.vscdb",
+      "copiedPath": "cursor/d2ff55c4f6ce77480763240ce2169fc4/state.vscdb",
+      "timestampUsed": "2026-03-22T12:29:12.946Z",
+      "type": "workspace_state",
+      "metadata": {
+        "matchedFolders": [
+          "/Users/sprasanna/dev/github.com/sprasanna/dep-graph"
+        ]
+      }
+    }
+  ],
+  "totalArtifacts": 2
+}
